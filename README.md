@@ -15,8 +15,9 @@ This repository documents my hands-on journey learning Python. Rather than just 
 
 | Script | Description | Concepts Used |
 |---|---|---|
-| `number_guess_game.py` | Guess the secret number with hints (too high/low) | `random`, loops, conditionals |
 | `calculator.py` | Performs basic arithmetic operations | functions, input handling |
+| `number_guess_game.py` | Guess the secret number with hints (too high/low) | `random`, loops, conditionals |
+| `tic_tac_toe_game.py` | Play X or O | functions, while , loops, conditionals |
 
 ## 🚀 How to Run
 
